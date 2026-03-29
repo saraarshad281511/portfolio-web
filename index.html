@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sara Arshad | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+
+
+<body>
+    <nav>
+        <a onclick=" scrollToSection('home')">Home</a>
+        <a onclick="scrollToSection('about')">About</a>
+        <a onclick="scrollToSection('skills')">Skills</a>
+        <a onclick="scrollToSection('projects')">Projects</a>
+        <a onclick="scrollToSection('experience')">Experience</a>
+        <a onclick="scrollToSection('contact')">Contact</a>
+    </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Hi, I'm <span class="highlight" id="typing"></span></h1>
+        <p>Frontend Developer | React | JavaScript</p>
+        <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I am a Computer Science graduate with experience in frontend development and teaching. I specialize in
+            building responsive and interactive websites.</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Node.js</span>
+        <span>Python</span>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="card">Quiz App</div>
+            <div class="card">Chat App</div>
+            <div class="card">Animation Project</div>
+            <div class="card">Self Driving Car</div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <h2>Experience</h2>
+        <div class="experience-item">Frontend & Python Instructor (2020 - Present)</div>
+        <div class="experience-item">IT Trainer (2023 - Present)</div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Your Name" required />
+            <div class="toggle-btn" onclick="toggleTheme()">🌓</div>, initial-scale=1.0">
+            <title>Document</title>
+            </head>
+            <script src="script.js"></script>
+</body>
+
+</html>
